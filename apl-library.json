@@ -1,0 +1,20 @@
+{
+  "name": "nrel_pysam",
+  "package": "NREL-PySAM",
+  "version": "1.0.0",
+  "title": "مكتبة nrel_pysam — مكتبة PySAM للغة APL للغة APL",
+  "description": "مكتبة PySAM للغة APL. كلمات عربية للغة APL تلف حزمة PySAM.",
+  "entry": "nrel_pysam_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "NREL-PySAM"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nrel_pysam"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nrel_pysam"
+}
